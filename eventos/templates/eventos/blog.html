@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block titulo %}Mi blog{% endblock %}
+
+{% block contenido %}
+  
+<span class="badge bg-primary">{{ id }}</span>
+<span class="badge bg-secondary">{{ nombre_prod }}</span>
+<span class="badge bg-success">{{ precio }} Bs</span>
+<span class="badge bg-danger">Danger</span>
+<span class="badge bg-warning text-dark">Warning</span>
+<span class="badge bg-info text-dark">Info</span>
+<span class="badge bg-light text-dark">Light</span>
+<span class="badge bg-dark">Dark</span>
+
+
+{% endblock %}
