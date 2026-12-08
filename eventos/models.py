@@ -25,6 +25,7 @@ class Evento(models.Model):
     fecha_inicio = models.DateTimeField()
     lugar = models.CharField(max_length=150)
     cupo = models.PositiveIntegerField(default=50)
+    imagen = models.ImageField(upload_to="eventos/", blank=True)
     publicado = models.BooleanField(default=True)
     creado = models.DateTimeField(auto_now_add=True)
     actualizado = models.DateTimeField(auto_now=True)

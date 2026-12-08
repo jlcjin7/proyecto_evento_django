@@ -13,6 +13,9 @@
 
   <div class="row g-4">
     <div class="col-lg-8">
+      {% if evento.imagen %}
+         <img src="{{ evento.imagen.url }}" class="img-fluid rounded mb-3" alt="{{ evento.titulo }}">
+      {% endif %}
       <span class="badge text-bg-success mb-2">{{ evento.categoria }}</span>
       <h1 class="mb-3">{{ evento.titulo }}</h1>
       <p class="lead">{{ evento.descripcion|linebreaksbr }}</p>
